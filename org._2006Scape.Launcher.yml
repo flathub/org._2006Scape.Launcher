@@ -31,7 +31,7 @@ modules:
       path: run.sh
     - type: file
       url: https://2006Scape.org/Downloads/2006Scape_Launcher.jar
-      sha256: de3df12cd43ecbeba57b662001c9c2cf39b9c7aca4b9bedf36f6e3b56619a668
+      sha256: 773e53ee54a35d3774937b7cab837528c6023ffcfba0ecc1cae2ee7de5bc3236
     - type: file
       path: org._2006Scape.Launcher.desktop
     - type: file
